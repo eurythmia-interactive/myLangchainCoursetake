@@ -1,0 +1,8 @@
+node_modules
+.next
+MD-files
+.git
+.env.local
+*.md
+langchain-doc.html
+sql_agent2.ts.md
